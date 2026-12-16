@@ -227,8 +227,8 @@ const PUBLICATIONS = [
     title: "On interpolation of variable Lebesgue spaces over spaces of homogeneous type",
     authors: "A. Shalukhina",
     journal: "<em>Tbilisi Analysis and PDE Seminar</em> (Trends in Mathematics 20, Birkhäuser)",
-    details: "To appear",
-    doi: "https://link.springer.com/book/9783032218063",
+    details: "172–178",
+    doi: "https://doi.org/10.1007/978-3-032-21807-0_20",
     abstract: String.raw`We show that the Hardy--Littlewood maximal operator $M$ is bounded on a variable 
                         Lebesgue space $L^{p(\cdot)}(X)$, $1<p_-\le p_+<\infty$, over a space of homogeneous type
                         $X$ if and only if, for every $q\in(1,\infty)$, the exponent $p(\cdot)$ can be represented
@@ -243,10 +243,10 @@ const PUBLICATIONS = [
   EDITOR = {Duduchava, Roland and Shargorodsky, Eugene and Tephnadze, George},
   SERIES = {Trends in Mathematics},
   VOLUME = {20},
+  PAGES = {172--178},
   PUBLISHER = {Birkh{\"a}user},
   ADDRESS = {Cham},
   YEAR = {2026},
-  NOTE = {To appear},
 }`
   },
   {
