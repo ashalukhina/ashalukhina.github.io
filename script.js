@@ -247,6 +247,7 @@ const PUBLICATIONS = [
   PUBLISHER = {Birkh{\"a}user},
   ADDRESS = {Cham},
   YEAR = {2026},
+  DOI = {10.1007/978-3-032-21807-0_20},
 }`
   },
   {
